@@ -207,7 +207,7 @@ h1 { text-align: center; }
 </style>
 </div>
 
-# Artush TimeTracker
+# Artush Time Tracker
 
 <div style="width: 100%; max-width: 1200px; margin: 0 auto;">
   <object type="image/svg+xml" data="time-tracker.svg" title="ArtushVision Time Tracker Features - Visual Timelines and Drag-and-Drop Scheduling" aria-label="ArtushVision Time Tracker Features - Visual Timelines and Drag-and-Drop Scheduling" style="width: 100%; height: auto; display: block;">
@@ -219,15 +219,15 @@ h1 { text-align: center; }
 
 **Fast, 100% offline desktop work log, live stopwatch time tracker, and professional billing report generator.**
 
-**Artush TimeTracker** is an intuitive, privacy-first desktop application crafted for freelancers, software developers, IT administrators, consultants, and independent professionals. Track your daily workload with high-precision live stopwatches or an **integrated Pomodoro focus timer**, toggle tracking globally with **system hotkeys**, organize client projects with customizable hourly rates and multi-currency billing, eliminate time overlap collisions, mirror your backups automatically to cloud storage, and generate executive-ready timesheets in PDF, Excel (.xlsx), CSV, and **instant Plain Text / Markdown (.txt / .md)** formats — without cloud subscriptions, mandatory logins, or third-party telemetry.
+**Artush Time Tracker** is an intuitive, privacy-first desktop application crafted for freelancers, software developers, IT administrators, consultants, and independent professionals. Track your daily workload with high-precision live stopwatches or an **integrated Pomodoro focus timer**, toggle tracking globally with **system hotkeys**, organize client projects with customizable hourly rates and multi-currency billing, eliminate time overlap collisions, mirror your backups automatically to cloud storage, and generate executive-ready timesheets in PDF, Excel (.xlsx), CSV, and **instant Plain Text / Markdown (.txt / .md)** formats — without cloud subscriptions, mandatory logins, or third-party telemetry.
 
   <a href="images/stats.webp" target="_blank" rel="noopener noreferrer">
-    <img src="images/stats.webp" width="100%" alt="Artush TimeTracker - Detailed productivity statistics and tracked hours overview">
+    <img src="images/stats.webp" width="100%" alt="Artush Time Tracker - Detailed productivity statistics and tracked hours overview">
   </a>
 
 ---
 
-## How Does Artush TimeTracker Work?
+## How Does Artush Time Tracker Work?
 
 **Take full control of your working hours, project billing, and client timesheets in three easy steps:**
 
@@ -235,7 +235,7 @@ h1 { text-align: center; }
 Begin logging immediately with the **One-Click Record Action (`▶ Start` / `⏹ Save`)** located right in the top navigation bar, hit your **Global System Hotkey (`Ctrl+Alt+S`)** from any app on your machine, activate the **Pomodoro focus timer**, or visually create tasks on the interactive **Day**, **Week**, or **Month** timelines. Select a client project and activity type, or simply type a task title for spontaneous standalone tasks without picking a project. Mark entries as billable or non-billable, and take advantage of automatic hourly rate calculation with custom rate overrides. Need to record an unpaid lunch or break? Simply check the box to exclude it from your productive work hours with one click.
 
 ### 2. Prevent Scheduling Conflicts Automatically
-Artush TimeTracker features an intelligent collision protection engine. If a newly created task, live recorded block, or dragged time entry overlaps with an existing appointment, the system immediately flags the conflict and suggests optimal start and end times to fit your schedule without tedious recalculation.
+Artush Time Tracker features an intelligent collision protection engine. If a newly created task, live recorded block, or dragged time entry overlaps with an existing appointment, the system immediately flags the conflict and suggests optimal start and end times to fit your schedule without tedious recalculation.
 
 ### 3. Generate Professional Client Timesheets & Invoices
 Filter your workload by project, date range, activity type, or custom tags. Export polished **PDF timesheets** complete with analytics charts, itemized earnings, and official Sign-Off signature sections, structured **Excel spreadsheets (.xlsx)** with native column charts and summary sheets, standard **CSV files** ready for your accounting system, or **instant Plain Text / Markdown reports (.txt / .md)** with **1-click clipboard copy** for quick email updates, Slack channels, or invoicing notes.
@@ -248,14 +248,14 @@ Unlike modern cloud trackers that store sensitive client names, financial rates,
 
 * **Your Data Stays on Your Machine:** Everything is stored locally in a secure SQLite database (`tracker_data.db`).
 * **Zero Telemetry & Zero Tracking:** No activity logs, tracking scripts, or analytics beacons leave your computer.
-* **Dual-Layer Data Protection & Automated Cloud Mirroring:** Enjoy the privacy of local storage combined with the safety of the cloud. In addition to local automatic rotating database backups on startup, Artush TimeTracker can automatically mirror every backup ZIP archive directly to your preferred cloud folder (OneDrive, Google Drive, Dropbox) or external network NAS / USB drive.
+* **Dual-Layer Data Protection & Automated Cloud Mirroring:** Enjoy the privacy of local storage combined with the safety of the cloud. In addition to local automatic rotating database backups on startup, Artush Time Tracker can automatically mirror every backup ZIP archive directly to your preferred cloud folder (OneDrive, Google Drive, Dropbox) or external network NAS / USB drive.
 * **Instant Speed & No Latency:** Enjoy blazing-fast UI responsiveness, smooth zooming, and instant search without relying on an active internet connection.
 
 ---
 
 ### Designed for Every Professional Workflow
 
-Whether you bill multiple external clients by the hour or track internal engineering sprint tasks, Artush TimeTracker fits your routine:
+Whether you bill multiple external clients by the hour or track internal engineering sprint tasks, Artush Time Tracker fits your routine:
 
 * **Software Developers & DevOps Engineers:** Track sprints, customer deployments, bug fixes, and server maintenance with `#tags` and rich notes.
 * **Freelancers & Contractors:** Keep precise records of billable vs. non-billable hours, apply custom task rate overrides for rush/night assignments, calculate projected earnings in real time across multiple currencies, and provide clients with verifiable timesheets.
@@ -263,7 +263,7 @@ Whether you bill multiple external clients by the hour or track internal enginee
 * **Consultants, Designers & Photographers:** Easily switch between projects, monitor project time budgets, and review monthly workload distribution.
 
 <a href="images/task-detail.webp" target="_blank" rel="noopener noreferrer">
-  <img src="images/task-detail.webp" width="100%" alt="Artush TimeTracker - Detailed task view with logged time, description, and project assignment">
+  <img src="images/task-detail.webp" width="100%" alt="Artush Time Tracker - Detailed task view with logged time, description, and project assignment">
 </a>
 
 ---
@@ -279,7 +279,7 @@ Everything you need to master your schedule, track billable time, and generate f
   Built directly into the Quick-Timer bar for maximum productivity. Seamlessly split your day into focused sprints: configurable focus work (e.g. 25 min), refreshing short breaks (e.g. 5 min), and restorative long breaks (e.g. 15 min after 4 completed cycles). Features optional auto-starting of breaks, gentle audio chimes, native desktop notifications on phase transitions, and quick skip controls (`☕ Skip to Break` / `🍅 Skip to Work`).
 
 * **⌨️ Global System-Wide Hotkey (Start / Stop From Anywhere)**  
-  Control your tracker instantly without ever leaving your IDE, browser, or terminal. Press a customizable global shortcut (e.g. **`Ctrl+Alt+S`**, **`Win+Alt+S`**, **`Ctrl+Shift+S`**, or **`F10`**) to toggle time recording on and off from any application, even when Artush TimeTracker is minimized quietly in the Windows System Tray.
+  Control your tracker instantly without ever leaving your IDE, browser, or terminal. Press a customizable global shortcut (e.g. **`Ctrl+Alt+S`**, **`Win+Alt+S`**, **`Ctrl+Shift+S`**, or **`F10`**) to toggle time recording on and off from any application, even when Artush Time Tracker is minimized quietly in the Windows System Tray.
 
 * **📋 Instant Plain Text & Markdown Timesheets with 1-Click Clipboard Copy**  
   Need to send your client a quick email update, post your daily standup in Slack or Microsoft Teams, or paste a summary into an invoice? Export clean, lightweight **Text (.txt)** or **Markdown (.md)** timesheets instantly. With the dedicated **"📋 Copy to Clipboard"** button, your full daily or period report is in your clipboard in a fraction of a second — zero file browsing, zero manual Ctrl+A / Ctrl+C. Fully localized in all 19 supported languages.
@@ -300,7 +300,7 @@ Everything you need to master your schedule, track billable time, and generate f
   Never worry about hard drive failures or machine damage. With built-in Cloud Mirroring, every timestamped backup ZIP archive created on startup or on demand is automatically mirrored to your chosen folder — seamlessly syncing with **Microsoft OneDrive**, **Google Drive**, **Dropbox**, local network **NAS**, or an external **USB drive**.
 
 * **Global Multilingual Support (19 Languages with Flag Icons)**  
-  Artush TimeTracker is fully localized into **19 languages** with native names and visual flag icons directly in the top navigation bar and settings:  
+  Artush Time Tracker is fully localized into **19 languages** with native names and visual flag icons directly in the top navigation bar and settings:  
   **Čeština**, **English**, **Slovenčina**, **Deutsch**, **Polski**, **Español**, **Français**, **Italiano**, **Português**, **Русский**, **Українська**, **Magyar**, **Türkçe**, **Tiếng Việt**, **简体中文**, **日本語**, **한국어**, **العربية**, and **עברית**. Native Qt locales ensure calendar days, months, and numbers format naturally according to your region.
 
 * **Visual Calendar Timelines (Day, Week & Month Views)**  
@@ -343,7 +343,7 @@ Everything you need to master your schedule, track billable time, and generate f
   Export client-ready PDF documents featuring executive summaries with total invoiced amounts, embedded high-resolution charts, full task logs with individual earnings, and formal Employee & Manager signature lines.
 
 <a href="images/time-sheet.webp" target="_blank" rel="noopener noreferrer">
-  <img src="images/time-sheet.webp" width="100%" alt="Artush TimeTracker - Detailed timesheet view with logged tasks and total hours summary">
+  <img src="images/time-sheet.webp" width="100%" alt="Artush Time Tracker - Detailed timesheet view with logged tasks and total hours summary">
 </a>
 
 * **Structured Excel (.xlsx) & CSV Exports**  
@@ -359,7 +359,7 @@ Everything you need to master your schedule, track billable time, and generate f
 
 ## App Controls & Navigation
 
-Artush TimeTracker is organized into clean, dedicated modules accessible via the top navigation bar:
+Artush Time Tracker is organized into clean, dedicated modules accessible via the top navigation bar:
 
 ### 1. Quick-Timer Bar (Top Navigation Bar)
 * **One-Click Record Action (`▶ Start` / `⏹ Save`):** High-visibility primary action button to start recording immediately or finish and commit the logged task into your calendar.
@@ -371,7 +371,7 @@ Artush TimeTracker is organized into clean, dedicated modules accessible via the
 * **Language Switcher with Visual Flags:** Quick-switch between 19 languages directly from the top bar with visual flag icons (e.g., `[ 🇨🇿 CZ ▾ ]` or `[ 🇺🇸 EN ▾ ]`).
 
 <a href="images/recording-work.webp" target="_blank" rel="noopener noreferrer">
-  <img src="images/recording-work.webp" width="100%" alt="Artush TimeTracker - Recording work session with active timer">
+  <img src="images/recording-work.webp" width="100%" alt="Artush Time Tracker - Recording work session with active timer">
 </a>
 
 ### 2. Day View
@@ -392,7 +392,7 @@ Artush TimeTracker is organized into clean, dedicated modules accessible via the
 * **Batch Copy to Workdays:** Right-click any task to replicate it across all remaining business days of the week.
 
   <a href="images/week-view.webp" target="_blank" rel="noopener noreferrer">
-    <img src="images/week-view.webp" width="100%" alt="Artush TimeTracker - Weekly timeline showing active tasks and tracked time">
+    <img src="images/week-view.webp" width="100%" alt="Artush Time Tracker - Weekly timeline showing active tasks and tracked time">
   </a>
 
 ### 4. Month View
@@ -401,7 +401,7 @@ Artush TimeTracker is organized into clean, dedicated modules accessible via the
 * **One-Click Day Jump:** Click any calendar cell to instantly open and edit that specific day.
 
   <a href="images/month-view.webp" target="_blank" rel="noopener noreferrer">
-    <img src="images/month-view.webp" width="100%" alt="Artush TimeTracker - Monthly overview of recorded activities and work hours">
+    <img src="images/month-view.webp" width="100%" alt="Artush Time Tracker - Monthly overview of recorded activities and work hours">
   </a>
 
 ### 5. Global Search (`Ctrl+F`)
@@ -410,7 +410,7 @@ Artush TimeTracker is organized into clean, dedicated modules accessible via the
 * **Direct Navigation:** Click **View Day →** next to any search result to open the day view at the exact time slot.
 
  <a href="images/search-work.webp" target="_blank" rel="noopener noreferrer">
-    <img src="images/search-work.webp" width="100%" alt="Artush TimeTracker - Search in logged work by keywords and filters">
+    <img src="images/search-work.webp" width="100%" alt="Artush Time Tracker - Search in logged work by keywords and filters">
   </a>
 
 ### 6. Statistics & Analytics
@@ -484,7 +484,7 @@ Export your work logs accurately with versatile filtering (by client, work type,
 
 ## Fair & Transparent Licensing (Free vs. PRO)
 
-Artush TimeTracker is crafted with respect for user freedom and fair pricing:
+Artush Time Tracker is crafted with respect for user freedom and fair pricing:
 
 | Feature / Capability | Free Edition (FREE) | Professional Edition (PRO) |
 | :--- | :---: | :---: |
@@ -514,13 +514,13 @@ Artush TimeTracker is crafted with respect for user freedom and fair pricing:
 
 <p align="center">
   <a href="images/settings.webp" target="_blank" rel="noopener noreferrer">
-    <img src="images/settings.webp" width="32%" alt="Artush TimeTracker - Application settings and general preferences">
+    <img src="images/settings.webp" width="32%" alt="Artush Time Tracker - Application settings and general preferences">
   </a>
   <a href="images/project-settings.webp" target="_blank" rel="noopener noreferrer">
-    <img src="images/project-settings.webp" width="32%" alt="Artush TimeTracker - Project configuration and task rate settings">
+    <img src="images/project-settings.webp" width="32%" alt="Artush Time Tracker - Project configuration and task rate settings">
   </a>
   <a href="images/public-holidays.webp" target="_blank" rel="noopener noreferrer">
-    <img src="images/public-holidays.webp" width="32%" alt="Artush TimeTracker - Public holidays and non-working days management">
+    <img src="images/public-holidays.webp" width="32%" alt="Artush Time Tracker - Public holidays and non-working days management">
   </a>
 </p>
 
@@ -552,9 +552,9 @@ Artush TimeTracker is crafted with respect for user freedom and fair pricing:
 
 ## Links & Downloads
 
-**Artush TimeTracker (Desktop Application for Windows)**
+**Artush Time Tracker (Desktop Application for Windows)**
 
-[**Download Artush TimeTracker for Windows from GitHub (Free Version)**](https://github.com/Artushfoto/ArtushTime-Tracker/releases/) *(Latest Stable Release)*
+[**Download Artush Time Tracker for Windows from GitHub (Free Version)**](https://github.com/Artushfoto/ArtushTime-Tracker/releases/) *(Latest Stable Release)*
 
 ---
 
@@ -562,7 +562,7 @@ Artush TimeTracker is crafted with respect for user freedom and fair pricing:
   <tr>
     <th style="text-align: center; padding: 25px 15px; background-color: rgba(0, 164, 239, 0.08); border: 1px solid rgba(0, 164, 239, 0.3); border-radius: 6px;">
       <!-- Microsoft Store Button -->
-      <a href="https://apps.microsoft.com/store/detail/XP9M08J0BVR559" target="_blank" rel="noopener noreferrer" title="Get Artush TimeTracker on Microsoft Store" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; width: 100%; max-width: 420px; font-size: 1.05em; font-weight: 600; padding: 14px 20px; margin: 0 auto; background: #ffffff; border: 1px solid #00A4EF; border-radius: 6px; color: #1a1a1a; text-decoration: none; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: all 0.2s ease;">
+      <a href="https://apps.microsoft.com/store/detail/XP9M08J0BVR559" target="_blank" rel="noopener noreferrer" title="Get Artush Time Tracker on Microsoft Store" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; width: 100%; max-width: 420px; font-size: 1.05em; font-weight: 600; padding: 14px 20px; margin: 0 auto; background: #ffffff; border: 1px solid #00A4EF; border-radius: 6px; color: #1a1a1a; text-decoration: none; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: all 0.2s ease;">
         <!-- Microsoft Logo SVG -->
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink: 0;">
           <path d="M1 1H10.5V10.5H1V1Z" fill="#F25022"/>
@@ -589,7 +589,7 @@ Artush TimeTracker is crafted with respect for user freedom and fair pricing:
 <table style="width: 100%; display: table; border-collapse: collapse; margin-top: 20px;">
   <tr>
     <th style="text-align: center; padding: 25px 15px; background-color: rgba(45, 164, 78, 0.1); border: 1px solid rgba(45, 164, 78, 0.3); border-radius: 6px;">
-      <a href="https://buy.polar.sh/polar_cl_XeIcjrX0VuAY1mG4nZkEt1nCJCZyCvpKujQ1k1wTiCW" title="Proceed to secure checkout for Artush TimeTracker" class="btn btn-success" style="width: 100%; max-width: 400px; font-size: 1.1em; padding: 15px; margin: 0 auto; display: inline-block; text-decoration: none;">👉 CLICK TO BUY - Secure Checkout</a>
+      <a href="https://buy.polar.sh/polar_cl_XeIcjrX0VuAY1mG4nZkEt1nCJCZyCvpKujQ1k1wTiCW" title="Proceed to secure checkout for Artush Time Tracker" class="btn btn-success" style="width: 100%; max-width: 400px; font-size: 1.1em; padding: 15px; margin: 0 auto; display: inline-block; text-decoration: none;">👉 CLICK TO BUY - Secure Checkout</a>
     </th>
   </tr>
   <tr>
@@ -630,7 +630,7 @@ Lightweight, ad-free mobile GPS track logger for photographers and outdoor photo
 
 ---
 
-*Artush TimeTracker — precise time tracking, intuitive scheduling, and effortless client billing.*
+*Artush Time Tracker — precise time tracking, intuitive scheduling, and effortless client billing.*
 
 <!-- Deferred and conditional loading of Google Analytics respecting Cookie Consent -->
 <script>
