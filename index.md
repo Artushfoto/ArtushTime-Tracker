@@ -207,7 +207,7 @@ h1 { text-align: center; }
 </style>
 </div>
 
-# Artush Time Tracker
+# Artush Time Tracker Free
 
 <div style="width: 100%; max-width: 1200px; margin: 0 auto;">
   <object type="image/svg+xml" data="time-tracker.svg" title="ArtushVision Time Tracker Features - Visual Timelines and Drag-and-Drop Scheduling" aria-label="ArtushVision Time Tracker Features - Visual Timelines and Drag-and-Drop Scheduling" style="width: 100%; height: auto; display: block;">
