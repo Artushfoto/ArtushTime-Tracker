@@ -562,7 +562,7 @@ Artush Time Tracker is crafted with respect for user freedom and fair pricing:
   <tr>
     <th style="text-align: center; padding: 25px 15px; background-color: rgba(0, 164, 239, 0.08); border: 1px solid rgba(0, 164, 239, 0.3); border-radius: 6px;">
       <!-- Microsoft Store Button -->
-      <a href="https://apps.microsoft.com/store/detail/XP9M08J0BVR559" target="_blank" rel="noopener noreferrer" title="Get Artush Time Tracker on Microsoft Store" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; width: 100%; max-width: 420px; font-size: 1.05em; font-weight: 600; padding: 14px 20px; margin: 0 auto; background: #ffffff; border: 1px solid #00A4EF; border-radius: 6px; color: #1a1a1a; text-decoration: none; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: all 0.2s ease;">
+      <a href="https://apps.microsoft.com/detail/9PNNZ2XVM7KS" target="_blank" rel="noopener noreferrer" title="Get Artush Time Tracker on Microsoft Store" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; width: 100%; max-width: 420px; font-size: 1.05em; font-weight: 600; padding: 14px 20px; margin: 0 auto; background: #ffffff; border: 1px solid #00A4EF; border-radius: 6px; color: #1a1a1a; text-decoration: none; box-shadow: 0 2px 4px rgba(0,0,0,0.06); transition: all 0.2s ease;">
         <!-- Microsoft Logo SVG -->
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="flex-shrink: 0;">
           <path d="M1 1H10.5V10.5H1V1Z" fill="#F25022"/>
