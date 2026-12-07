@@ -380,7 +380,7 @@ Artush Time Tracker is organized into clean, dedicated modules accessible via th
 * **Smooth Zooming:** Use `Ctrl + Mouse Wheel`, `Ctrl++` / `Ctrl+-`, or click `Fit Day` (`Ctrl+0`) to scale your timeline comfortably.
 * **Fast Day Navigation:** Use `Alt + Left/Right` or `Shift + Left/Right` to jump between consecutive days.
 * **Task Management:** Double-click or click-and-drag to create new tasks; drag top/bottom edge handles to resize durations with 15-minute snapping; right-click to edit, replicate across days, or delete.
-* **Header Summary:** Real-time counters showing **Total Worked Hours**, **Billable Time**, **Break / Unpaid Time**, and **Estimated Gross Revenue** (with multi-currency aggregation), updated dynamically while timers record.
+* **Header Summary & Billability Badges (`$`):** Real-time counters showing **Total Worked Hours**, **Billable Time**, **Break / Unpaid Time**, and **Estimated Gross Revenue** (with multi-currency aggregation), plus a clear visual **`$` billability badge** directly on billable task blocks.
 * **Interactive Timeline Tooltips:** Hover over any task block to inspect its full billing status, applied hourly rate, and calculated monetary reward in real time.
 
 ### 3. Week View
@@ -388,7 +388,7 @@ Artush Time Tracker is organized into clean, dedicated modules accessible via th
 * **Shift + Mouse Wheel Week Navigation:** Hold `Shift` and scroll your mouse wheel anywhere on the week canvas to flip backward and forward between weeks effortlessly. You can also use `Shift+Left` / `Shift+Right` or `Alt+Left` / `Alt+Right`.
 * **Drag-and-Drop Rescheduling & `Ctrl` Cloning:** Effortlessly move tasks between days and hours with instant collision feedback, or hold `Ctrl` while dragging to duplicate tasks.
 * **Edge Auto-Scrolling:** Dragging a task near the top or bottom edge of the timeline automatically scrolls the viewport smoothly.
-* **Live Week Tracker Badge:** Today's column dynamically displays `● REC +XXm` reflecting in-flight timer progress in real time.
+* **Live Week Tracker & Billability Badges:** Today's column dynamically displays `● REC +XXm` reflecting in-flight timer progress in real time, and billable task blocks display a visual **`$` badge** for instant at-a-glance billing clarity.
 * **Batch Copy to Workdays:** Right-click any task to replicate it across all remaining business days of the week.
 
   <a href="images/week-view.webp" target="_blank" rel="noopener noreferrer">
@@ -407,7 +407,7 @@ Artush Time Tracker is organized into clean, dedicated modules accessible via th
 ### 5. Global Search (`Ctrl+F`)
 * **Multi-Field Filtering:** Search through task titles, rich notes, tags (`#tag`), submitters, projects, and work types simultaneously.
 * **Time Range Selector:** Filter searches by *Current Week*, *Current Month*, *Current Year*, *All Time*, or a *Custom Date Range*.
-* **Direct Navigation:** Click **View Day →** next to any search result to open the day view at the exact time slot.
+* **Direct Navigation & Billability Indicators:** Search results display clear **`$` billability badges** alongside each record; click **View Day →** next to any result to open the day view at the exact time slot.
 
  <a href="images/search-work.webp" target="_blank" rel="noopener noreferrer">
     <img src="images/search-work.webp" width="100%" alt="Artush Time Tracker - Search in logged work by keywords and filters">
@@ -415,7 +415,7 @@ Artush Time Tracker is organized into clean, dedicated modules accessible via th
 
 ### 6. Statistics & Analytics
 * **Summary Metrics:** Instant computation of Total Logged Hours, Billable Time, Non-Billable Time, Breaks, and Estimated Gross Revenue grouped by currency.
-* **Project & Activity Breakdowns:** Clean data tables showing total hours, billable percentages, and financial summaries per client.
+* **Project & Activity Breakdowns with Click-Through Drilldown:** Clean read-only data tables (protected against accidental inline edits) showing total hours, billable percentages, and financial summaries per client. Click through directly from any project or activity row—or use the row context menu—to open filtered Search results for those exact records.
 * **Interactive Chart Engine:**
   * **Pie Charts:** Project distribution and Work type share.
   * **Bar Charts:** Daily hours progression, project volume comparisons, and activity distribution.
@@ -535,10 +535,10 @@ Artush Time Tracker is crafted with respect for user freedom and fair pricing:
 ### How to Install and Launch:
 
 * **Windows Installer (`.exe`):**
-  Download and run `ArtushTimeTracker_Setup_v1.1.exe` for a standard guided setup. Automatically creates Desktop and Start Menu shortcuts and registers a clean uninstaller. Safe updates preserve your existing database and settings.
+  Download and run `ArtushTimeTracker_Setup_v1.11.1.exe` for a standard guided setup. Automatically creates Desktop and Start Menu shortcuts and registers a clean uninstaller. Safe updates preserve your existing database and settings.
 
 * **Windows Portable Edition (`.zip`):**
-  Ideal for USB flash drives or running without administrator privileges. Extract `Artush_Time_Tracker_portable_1.1.zip` into any folder and launch `ArtushTimeTracker.exe`. Requires no installation and makes no changes to the Windows Registry.
+  Ideal for USB flash drives or running without administrator privileges. Extract `Artush_Time_Tracker_portable_1.11.1.zip` into any folder and launch `ArtushTimeTracker.exe`. Requires no installation and makes no changes to the Windows Registry.
 
 * **Linux Standalone Package (`.tar.gz`):**
   Self-contained 64-bit Linux distribution. Extract the archive and launch the executable from your terminal or file manager:
@@ -554,7 +554,7 @@ Artush Time Tracker is crafted with respect for user freedom and fair pricing:
 
 **Artush Time Tracker (Desktop Application for Windows)**
 
-[**Download Artush Time Tracker for Windows from GitHub (Free Version)**](https://github.com/Artushfoto/ArtushTime-Tracker/releases/) *(Latest Stable Release)*
+[**Download Artush Time Tracker for Windows from GitHub (Free Version)**](https://github.com/Artushfoto/ArtushTIMEtracker/releases/latest) *(Latest Stable Release — v1.11.1)*
 
 ---
 

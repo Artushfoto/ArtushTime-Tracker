@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.1",
-  "release_date": "2026-10-13",
+  "latest_version": "1.11.1",
+  "release_date": "2026-12-07",
   "download_url": "https://github.com/Artushfoto/ArtushTIMEtracker/releases/latest",
   "installer_url": "https://github.com/Artushfoto/ArtushTIMEtracker/releases/latest",
-  "changelog": "Artush Time Tracker v2026.1 Release:<br>• Complete time tracking and planning (Day, Week, Month)<br>• Smart time conflict detection and automatic time adjustment<br>• Advanced analytics, pie and bar charts, billability tracking<br>• Professional export to PDF (including charts and approval section), Excel (.xlsx), and CSV<br>• Automatic check for new updates on GitHub<br>• 100% local SQLite database and secure ZIP backup & restore"
+  "changelog": "Artush Time Tracker v1.11.1:<br>• Visual billability badge ($) on task blocks in Week & Day views and in Search results<br>• Direct click-through from Statistics overview into filtered work log search by project and work type<br>• Protection against accidental inline cell edits in Statistics + new row context menu<br>• Updated Polar.sh licensing API to version 2026-10 (required compatibility before Jan 11, 2027) and improved HTTP 204 deactivation handling"
 }
