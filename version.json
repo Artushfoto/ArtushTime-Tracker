@@ -1,7 +1,7 @@
 {
   "latest_version": "1.11.1",
   "release_date": "2026-12-07",
-  "download_url": "https://github.com/Artushfoto/ArtushTIMEtracker/releases/latest",
-  "installer_url": "https://github.com/Artushfoto/ArtushTIMEtracker/releases/latest",
+  "download_url": "https://github.com/Artushfoto/ArtushTime-Tracker/releases/latest",
+  "installer_url": "https://github.com/Artushfoto/ArtushTime-Tracker/releases/download/1.11.1/ArtushTimeTracker_Setup_v1.11.1.exe",
   "changelog": "Artush Time Tracker v1.11.1:<br>• Visual billability badge ($) on task blocks in Week & Day views and in Search results<br>• Direct click-through from Statistics overview into filtered work log search by project and work type<br>• Protection against accidental inline cell edits in Statistics + new row context menu<br>• Updated Polar.sh licensing API to version 2026-10 (required compatibility before Jan 11, 2027) and improved HTTP 204 deactivation handling"
 }

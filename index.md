@@ -535,13 +535,13 @@ Artush Time Tracker is crafted with respect for user freedom and fair pricing:
 ### How to Install and Launch:
 
 * **Windows Installer (`.exe`):**
-  Download and run `ArtushTimeTracker_Setup_v1.11.1.exe` for a standard guided setup. Automatically creates Desktop and Start Menu shortcuts and registers a clean uninstaller. Safe updates preserve your existing database and settings.
+  Download and run [`ArtushTimeTracker_Setup_v1.11.1.exe`](https://github.com/Artushfoto/ArtushTime-Tracker/releases/download/1.11.1/ArtushTimeTracker_Setup_v1.11.1.exe) for a standard guided setup. Automatically creates Desktop and Start Menu shortcuts and registers a clean uninstaller. Safe updates preserve your existing database and settings.
 
 * **Windows Portable Edition (`.zip`):**
-  Ideal for USB flash drives or running without administrator privileges. Extract `Artush_Time_Tracker_portable_1.11.1.zip` into any folder and launch `ArtushTimeTracker.exe`. Requires no installation and makes no changes to the Windows Registry.
+  Ideal for USB flash drives or running without administrator privileges. Extract [`Artush_Time_Tracker_v1.11.1.zip`](https://github.com/Artushfoto/ArtushTime-Tracker/releases/download/1.11.1/Artush_Time_Tracker_v1.11.1.zip) into any folder and launch `ArtushTimeTracker.exe`. Requires no installation and makes no changes to the Windows Registry.
 
 * **Linux Standalone Package (`.tar.gz`):**
-  Self-contained 64-bit Linux distribution. Extract the archive and launch the executable from your terminal or file manager:
+  Self-contained 64-bit Linux distribution. Download [`Artush_Time_Tracker_Linux_x86_64.tar.gz`](https://github.com/Artushfoto/ArtushTime-Tracker/releases/download/1.11.1/Artush_Time_Tracker_Linux_x86_64.tar.gz), extract the archive, and launch the executable from your terminal or file manager:
   ```bash
   tar -xzf Artush_Time_Tracker_Linux_x86_64.tar.gz
   cd ArtushTimeTracker
@@ -554,7 +554,7 @@ Artush Time Tracker is crafted with respect for user freedom and fair pricing:
 
 **Artush Time Tracker (Desktop Application for Windows)**
 
-[**Download Artush Time Tracker for Windows from GitHub (Free Version)**](https://github.com/Artushfoto/ArtushTIMEtracker/releases/latest) *(Latest Stable Release — v1.11.1)*
+[**Download Artush Time Tracker from GitHub Releases (Free Version)**](https://github.com/Artushfoto/ArtushTime-Tracker/releases/latest) *(Latest Stable Release — v1.11.1)*
 
 ---
 
